@@ -493,10 +493,10 @@ Module.register("calendar", {
 			}
 
 			// Create fade effect.
-			if (index >= startFade) {
-				currentFadeStep = index - startFade;
-				eventWrapper.style.opacity = 1 - (1 / fadeSteps) * currentFadeStep;
-			}
+			// if (index >= startFade) {
+			// 	currentFadeStep = index - startFade;
+			// 	eventWrapper.style.opacity = 1 - (1 / fadeSteps) * currentFadeStep;
+			// }
 			wrapper.appendChild(eventWrapper);
 
 			if (this.config.showLocation) {

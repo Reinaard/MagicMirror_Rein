@@ -9,6 +9,10 @@ iframe.newsfeed-fullarticle {
   z-index: 1;
 }
 
+.newsfeed {
+  min-height: 70px;
+}
+
 .region.bottom.bar.newsfeed-fullarticle {
   bottom: inherit;
   top: -90px;

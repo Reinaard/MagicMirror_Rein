@@ -1,3 +1,8 @@
+.calendar {
+  background-color: #0000009c;
+  padding: 10px 20px;
+}
+
 .calendar .symbol {
   display: flex;
   flex-direction: row;

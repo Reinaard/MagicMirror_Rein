@@ -1,3 +1,8 @@
+.weather {
+  background-color: #0000009c;
+  padding: 10px 20px;
+}
+
 .weather .weathericon,
 .weather .fa-home {
   font-size: 75%;
